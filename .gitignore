@@ -1,0 +1,14 @@
+.idea/
+.DS_Store
+
+# env files with secrets
+.env
+flink-env.env
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# logs
+*.log
